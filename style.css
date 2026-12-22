@@ -1,0 +1,31 @@
+/* Hallmark · theme: custom · genre: playful · skeleton: the yard from above is the first screen, price table, booking · signature: drag a pressure washer and the real color comes back, price painted on the road */
+/* critique: one yard, grass and road; dirt is the only texture */
+@font-face{font-family:"Albert";src:url(albert.woff2) format("woff2");font-weight:400 900;font-display:swap}
+:root{--face:"Albert",system-ui,sans-serif;--grass:#8fce72;--ink:#10301d;--road:#2c3338;--paint:#ffffff;--dash:#ffd23f;--paper:#f7faf1;--deep:#1d5a34;--mid:#2b7a48;--line:#d5dfca;--off:#c6cfbd;
+--s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:32px;--s7:48px;--s8:64px;--s9:96px;--r:8px}
+*{box-sizing:border-box;margin:0}html,body{overflow-x:clip}html{scroll-behavior:smooth}
+body{font:500 1.125rem/1.5 var(--face);color:var(--ink);background:var(--paper)}
+a{color:inherit;text-underline-offset:.2em}:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.wrap{width:min(1200px,100% - 48px);margin-inline:auto}fieldset{border:0;padding:0;min-width:0}legend{padding:0;font-weight:700;margin-bottom:var(--s2)}
+.sample{background:var(--ink);color:var(--paper);text-align:center;font-size:1rem;padding:var(--s2) var(--s4)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:var(--s4)}.top a{padding-block:var(--s3)}.name{font-size:1.375rem;font-weight:900;letter-spacing:-.02em;line-height:1.1;text-decoration:none}nav{display:flex;gap:var(--s5);white-space:nowrap}
+h1,h2{font-weight:900;letter-spacing:-.045em;line-height:.95;text-wrap:balance;overflow-wrap:break-word;min-width:0}h1{font-size:clamp(3rem,7.4vw,6rem)}h2{font-size:clamp(2.25rem,4.8vw,4rem)}.lead{font-size:1.3125rem;line-height:1.4;margin-top:var(--s4)}
+.yard{background:var(--grass)}.plot{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:var(--s6);align-items:center}.say fieldset{margin-top:var(--s6)}
+.map{position:relative;width:100%;max-width:640px;aspect-ratio:700/600;justify-self:end}.map svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.spot{appearance:none;position:absolute;border:0;padding:0;background:none;cursor:pointer;touch-action:none}.spot::after{content:"";position:absolute;inset:-7px}.spot canvas{position:absolute;inset:0;width:100%;height:100%;display:block}.spot:focus-visible{outline:4px solid var(--ink);outline-offset:2px;z-index:2}
+#wand{opacity:0}.live #wand{opacity:1}
+.road{background:var(--road);color:var(--paint);border-top:var(--s2) solid var(--off)}.lane{display:flex;justify-content:space-between;align-items:center;gap:var(--s5);padding-block:var(--s3)}.lane p{display:flex;align-items:center;gap:var(--s5)}
+.lane strong{font-size:4rem;font-weight:900;letter-spacing:-.05em;line-height:1;font-variant-numeric:tabular-nums}.lane span{line-height:1.35;max-width:24em}
+body.from .lane strong::before{content:"from ";font-size:1.125rem;letter-spacing:0}
+.btn{appearance:none;border:0;display:inline-block;background:var(--ink);color:var(--paper);font:800 1.1875rem/1.2 var(--face);padding:var(--s4) var(--s5);border-radius:var(--r);text-decoration:none;cursor:pointer;white-space:nowrap}.btn:hover{background:var(--deep)}.btn:active{transform:translateY(1px)}.btn:disabled{background:var(--line);color:var(--ink);cursor:not-allowed}
+.lane .btn{background:var(--dash);color:var(--ink)}.lane .btn:hover{background:var(--paint)}.lane :focus-visible{outline-color:var(--dash)}
+.seg{display:flex;gap:var(--s2)}label{position:relative;cursor:pointer}label input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer}
+label span{display:grid;place-content:center;text-align:center;min-height:48px;min-width:56px;padding:0 var(--s4);border-radius:var(--r);background:var(--paper);font-weight:700}label input:checked+span{background:var(--ink);color:var(--paper)}label input:focus-visible+span{outline:3px solid var(--ink);outline-offset:3px}
+.split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:var(--s6) var(--s8);padding-block:var(--s9)}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:var(--s4) 0;border-bottom:1px solid var(--line)}th:first-child{text-align:left}tbody th{font-size:1.375rem;font-weight:700}tbody td:last-child{font-size:1.75rem;font-weight:900;letter-spacing:-.03em}thead th{font-weight:500;font-size:1rem}
+.book{background:var(--mid);color:var(--paper)}.book form{display:grid;gap:var(--s5)}#days{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:var(--s2)}.book label span{color:var(--ink);padding-block:var(--s2);min-width:0}.book label input:checked+span{background:var(--dash);color:var(--ink)}.book label input:focus-visible+span,.book :focus-visible{outline-color:var(--paper)}#days em{font-style:normal;font-size:1.75rem;font-weight:900;line-height:1.1}.times div{display:flex;gap:var(--s2);flex-wrap:wrap}.book .btn{justify-self:start}
+footer{display:flex;justify-content:space-between;gap:var(--s5);padding-block:var(--s6);font-size:1rem}footer a{white-space:nowrap}
+@media (max-width:860px){.plot,.split{grid-template-columns:minmax(0,1fr)}.split{padding-block:var(--s8)}.plot{gap:var(--s4)}.map{justify-self:center}.say fieldset{margin-top:var(--s4);display:flex;align-items:center;gap:var(--s3)}.say legend{float:left;margin:0}
+ .road{position:fixed;inset:auto 0 0;z-index:5;border-top-width:3px;padding-bottom:env(safe-area-inset-bottom)}.lane strong{font-size:2.5rem}.lane p{gap:var(--s3)}.lane span{font-size:1rem}body{padding-bottom:88px}.map{margin-bottom:var(--s4)}}
+@media (max-width:600px){.wrap{width:calc(100% - 40px)}nav a:first-child{display:none}.name{font-size:1.1875rem}.lead{font-size:1.125rem;margin-top:var(--s2)}.map{width:calc(100% + 24px);margin-inline:-12px}label span{padding-inline:var(--s3);min-width:48px}#days{gap:var(--s1)}#days span{font-size:1rem}tbody th{font-size:1.125rem}tbody td:last-child{font-size:1.5rem}footer{display:block}footer a{display:inline-block;padding-block:var(--s3)}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition-duration:.01ms!important}}

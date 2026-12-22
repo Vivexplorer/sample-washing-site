@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Fernhollow Pressure Washing (sample site)</title>
+<meta name="description" content="A sample site for a made-up pressure washing company. Wash the driveway and see the price.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<p class="sample">Sample site by Vivaan Shah. Fernhollow, its prices and its dates are made up.</p>
+<main>
+<section class="yard" id="yard">
+  <header class="wrap top"><a class="name" href="#yard">Fernhollow Pressure Washing</a><nav aria-label="Main"><a href="#prices">Prices</a><a href="#day">Pick a day</a></nav></header>
+  <div class="wrap plot">
+    <div class="say"><h1>Wash it here first.</h1><p class="lead">Drag across the dirt, or tap a spot.</p>
+      <fieldset><legend>Cars side by side</legend><div class="seg" id="cars"></div></fieldset></div>
+    <div class="map" id="map">
+      <svg class="ground" viewBox="0 0 700 600" aria-hidden="true" id="ground"></svg>
+      <div id="spots" role="group" aria-label="Places to wash"></div>
+      <svg class="over" viewBox="0 0 700 600" aria-hidden="true">
+        <path d="M118 176h450v222H118z" fill="#0003" transform="translate(7 9)"/><path d="M118 176h450v222H118z" fill="#b8452f"/><path d="M118 176h450l-90 111H208z" fill="#cf5a3f"/><path d="M118 398h450l-90-111H208z" fill="#a53a27"/><path d="M118 176l90 111-90 111z" fill="#c04c35"/><path d="M208 287h270" stroke="#8a2d1d" stroke-width="5"/><path d="M262 214h34v38h-34z" fill="#7a3123"/><path d="M268 220h22v26h-22z" fill="#2b1b17"/>
+        <g fill="#2f7a3d"><circle cx="50" cy="110" r="42"/><circle cx="640" cy="235" r="48"/><circle cx="66" cy="470" r="34"/></g><g fill="#3f9450"><circle cx="42" cy="100" r="28"/><circle cx="630" cy="223" r="32"/><circle cx="60" cy="462" r="22"/></g><g fill="#2f7a3d"><circle cx="134" cy="412" r="13"/><circle cx="158" cy="414" r="15"/><circle cx="278" cy="414" r="14"/><circle cx="300" cy="411" r="11"/></g>
+        <g><circle cx="168" cy="92" r="27" fill="#fff"/><path d="M168 92V65a27 27 0 0 1 23 13zM168 92l23 14a27 27 0 0 1-23 13zM168 92l-23 14a27 27 0 0 1 0-28z" fill="#ffd23f"/></g>
+        <g id="wand"><circle r="27" fill="#ffffff80" stroke="#13324a" stroke-width="3"/><path d="M0 0l34 34" stroke="#13324a" stroke-width="9" stroke-linecap="round"/><path d="M0 0l12 12" stroke="#ffd23f" stroke-width="9" stroke-linecap="round"/></g>
+      </svg>
+    </div>
+  </div>
+  <div class="road"><div class="wrap lane"><p aria-live="polite"><strong id="total"></strong><span id="count"></span></p><a class="btn" href="#day">Pick a day</a></div></div>
+</section>
+<section class="wrap split" id="prices">
+  <div><h2>Priced by the square foot</h2><p class="lead" id="rule"></p></div>
+  <table><thead><tr><th scope="col">Place</th><th scope="col">Square feet</th><th scope="col">Price</th></tr></thead><tbody id="rates"></tbody></table>
+</section>
+<section class="book" id="day"><div class="wrap split">
+  <div><h2>Pick a day</h2><p class="lead" id="sum"></p></div>
+  <form id="book">
+    <fieldset><legend>Day</legend><div id="days"></div></fieldset>
+    <fieldset class="times"><legend>Arrival</legend><div>
+      <label><input type="radio" name="time" value="8 to 10 am" checked><span>8 to 10 am</span></label>
+      <label><input type="radio" name="time" value="noon to 2 pm"><span>Noon to 2 pm</span></label></div></fieldset>
+    <button class="btn" id="ask">Ask for this visit</button>
+    <p id="done" role="status"></p>
+  </form>
+</div></section>
+</main>
+<footer class="wrap"><p>Fernhollow is a made-up company. Site designed and built by Vivaan Shah, with AI tools.</p><a href="#yard">Back to the yard</a></footer>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
